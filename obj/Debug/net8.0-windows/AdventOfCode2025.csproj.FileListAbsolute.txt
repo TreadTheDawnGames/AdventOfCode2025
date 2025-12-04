@@ -1,0 +1,17 @@
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\AdventOfCode2025.exe
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\Input\Day1Input.txt
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\AdventOfCode2025.deps.json
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\AdventOfCode2025.runtimeconfig.json
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\AdventOfCode2025.dll
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\AdventOfCode2025.pdb
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\AdventOfCode2025.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\AdventOfCode2025.AssemblyInfoInputs.cache
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\AdventOfCode2025.AssemblyInfo.cs
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\AdventOfCode2025.csproj.CoreCompileInputs.cache
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\AdventOfCode2025.dll
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\refint\AdventOfCode2025.dll
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\AdventOfCode2025.pdb
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\AdventOfCode2025.genruntimeconfig.cache
+D:\Repos\AOC2025\AdventOfCode2025\obj\Debug\net8.0-windows\ref\AdventOfCode2025.dll
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\Input\testing.txt
+D:\Repos\AOC2025\AdventOfCode2025\bin\Debug\net8.0-windows\Input\Day2Input.txt
